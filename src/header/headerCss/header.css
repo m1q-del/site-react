@@ -1,0 +1,15 @@
+span{
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+}
+
+
+.header-list{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.btn-reg{
+    background: none;
+    border: none;
+}
